@@ -1,0 +1,165 @@
+/* Seth Soleil, MD — shared styles */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  background-color: #fbfbfa;
+  color: #1c1c1c;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  width: 100%;
+  max-width: 36rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* ---------- Business card ---------- */
+.card { text-align: center; }
+
+.card .name {
+  font-size: clamp(1.9rem, 6vw, 2.6rem);
+  letter-spacing: 0.06em;
+  font-weight: 400;
+}
+
+.card .role {
+  margin-top: 0.6rem;
+  font-size: 1.05rem;
+  color: #555;
+  font-style: italic;
+}
+
+.card .place {
+  margin-top: 0.2rem;
+  color: #888;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+
+.rule {
+  border: none;
+  border-top: 1px solid #d8d6d0;
+  width: 4.5rem;
+  margin: 1.8rem auto;
+}
+
+.contact {
+  display: flex;
+  justify-content: center;
+  gap: 1.6rem;
+  flex-wrap: wrap;
+}
+
+.contact a {
+  color: #1c4e80;
+  text-decoration: none;
+  font-size: 0.9rem;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s ease;
+}
+
+.contact a:hover { border-bottom-color: #1c4e80; }
+
+/* ---------- Interior pages ---------- */
+.page-title {
+  font-size: 1.8rem;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.4rem;
+}
+
+.page-sub {
+  color: #777;
+  font-size: 0.95rem;
+  margin-bottom: 2.5rem;
+}
+
+.piece { margin-bottom: 2rem; }
+
+.piece h2 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  font-family: Georgia, serif;
+}
+
+.piece h2 a { color: #1c1c1c; text-decoration: none; }
+.piece h2 a:hover { color: #1c4e80; }
+
+.piece p { color: #444; font-size: 0.92rem; margin-top: 0.3rem; }
+
+.pub-list { list-style: none; counter-reset: pub; }
+
+.pub-list li {
+  counter-increment: pub;
+  margin-bottom: 1.4rem;
+  padding-left: 2.2rem;
+  position: relative;
+  font-size: 0.95rem;
+}
+
+.pub-list li::before {
+  content: counter(pub) ".";
+  position: absolute;
+  left: 0;
+  color: #999;
+  font-size: 0.85rem;
+}
+
+.pub-list .authors { color: #555; }
+.pub-list .journal { color: #777; font-style: italic; }
+.pub-list a { color: #1c4e80; text-decoration: none; }
+.pub-list a:hover { text-decoration: underline; }
+
+.more {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e4e2dc;
+  font-size: 0.9rem;
+}
+
+.more a { color: #1c4e80; text-decoration: none; }
+.more a:hover { text-decoration: underline; }
+
+/* ---------- Footer & the whisper ---------- */
+footer {
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.whisper {
+  color: #1c1c1c;
+  opacity: 0.28;
+  text-decoration: none;
+  font-size: 1rem;
+  line-height: 1;
+  transition: opacity 0.25s ease;
+}
+
+.whisper:hover { opacity: 0.75; }
+
+@media (prefers-color-scheme: dark) {
+  body { background-color: #15161a; color: #e8e6e0; }
+  .card .role { color: #b0aca4; }
+  .card .place { color: #7d7a74; }
+  .rule { border-top-color: #33353b; }
+  .contact a, .more a, .pub-list a { color: #8ab4f8; }
+  .piece h2 a { color: #e8e6e0; }
+  .piece h2 a:hover { color: #8ab4f8; }
+  .piece p, .pub-list .journal { color: #a09c94; }
+  .pub-list .authors { color: #b0aca4; }
+  .more { border-top-color: #2a2c31; }
+  .whisper { color: #e8e6e0; }
+}
