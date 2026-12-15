@@ -48,6 +48,15 @@ main {
   font-size: 0.8rem;
 }
 
+/* ---------- The secret period ---------- */
+.secret-dot {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.secret-dot:hover { color: #1c4e80; }
+
 .rule {
   border: none;
   border-top: 1px solid #d8d6d0;
@@ -85,6 +94,33 @@ main {
   color: #777;
   font-size: 0.95rem;
   margin-bottom: 2.5rem;
+}
+
+/* ---------- Featured tile (Gideon's Log) ---------- */
+.tile {
+  border: 1px solid #e4e2dc;
+  border-radius: 6px;
+  padding: 1.2rem 1.4rem;
+  margin-bottom: 2.5rem;
+  transition: border-color 0.2s ease;
+}
+
+.tile:hover { border-color: #1c4e80; }
+
+.tile h2 {
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.tile p {
+  color: #555;
+  font-size: 0.92rem;
+  margin-top: 0.3rem;
+}
+
+.tile a {
+  color: inherit;
+  text-decoration: none;
 }
 
 .piece { margin-bottom: 2rem; }
@@ -133,7 +169,7 @@ main {
 .more a { color: #1c4e80; text-decoration: none; }
 .more a:hover { text-decoration: underline; }
 
-/* ---------- Footer & the whisper ---------- */
+/* ---------- Footer whisper (interior pages) ---------- */
 footer {
   padding: 1.5rem;
   text-align: center;
@@ -154,8 +190,12 @@ footer {
   body { background-color: #15161a; color: #e8e6e0; }
   .card .role { color: #b0aca4; }
   .card .place { color: #7d7a74; }
+  .secret-dot:hover { color: #8ab4f8; }
   .rule { border-top-color: #33353b; }
   .contact a, .more a, .pub-list a { color: #8ab4f8; }
+  .tile { border-color: #2a2c31; }
+  .tile:hover { border-color: #8ab4f8; }
+  .tile p { color: #a09c94; }
   .piece h2 a { color: #e8e6e0; }
   .piece h2 a:hover { color: #8ab4f8; }
   .piece p, .pub-list .journal { color: #a09c94; }
