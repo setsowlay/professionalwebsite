@@ -203,3 +203,17 @@ footer {
   .more { border-top-color: #2a2c31; }
   .whisper { color: #e8e6e0; }
 }
+/* ---------- Headshot ---------- */
+.headshot {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 25%;
+  margin-bottom: 1.2rem;
+  border: 1px solid #d8d6d0;
+}
+
+@media (prefers-color-scheme: dark) {
+  .headshot { border-color: #33353b; }
+}
